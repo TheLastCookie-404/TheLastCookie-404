@@ -44,7 +44,7 @@ Here are some ideas to get you started:
   </p>
 </div>
 
-![](https://github-readme-stats.vercel.app/api?username=ketchunes&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=TheLastCookie-404&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 
 <!-- <h2>Some stats</h2> -->
 <!-- <img align="center" src="https://github-readme-stats.vercel.app/api?username=TheLastCookie-404&theme=dark&show_icons=true&hide_border=true&count_private=true"> -->
